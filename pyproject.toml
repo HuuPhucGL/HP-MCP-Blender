@@ -1,0 +1,9 @@
+[project]
+name = "hp-mcp-blender"
+version = "1.0.0"
+description = "MCP server cho phep Claude dieu khien Blender (nha o, kien truc), chi ket noi noi bo"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nguyen Huu Phuc (CadHayVN.com)" }]
+dependencies = ["mcp>=1.2"]
